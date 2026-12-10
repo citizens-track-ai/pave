@@ -19,7 +19,7 @@
 # in the templates via {{ site.myvariable }}.
 
 title: Public AI Voice and Engagement Case Book
-email: pairs@pairs.site
+email: contact@pavecasebook.org
 description: >- # this means to ignore newlines until "baseurl:"
   Towards a Citizens Track on AI Governance
 baseurl: "" # the subpath of your site, e.g. /blog

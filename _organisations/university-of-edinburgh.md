@@ -6,7 +6,7 @@ slug: university-of-edinburgh
 # Name
 name: University of Edinburgh
 # Website address
-website-address: https://www.ed.ac.uk/
+website-address: "https://www.ed.ac.uk/"
 # Organisation type
 organisation-type:
 - Research
@@ -15,7 +15,7 @@ main-location:
 - edinburgh-scotland-united-kingdom
 # Lead organisation for
 lead-organisation-for:
-- kristian-ronn
-- science-ceilidh
-- bhutan-ai-society
+- participatory-harm-auditing-workbenches-and-methodologies-phawm
+- edinburgh-students-assembly-on-genai-in-higher-education
+- edinburgh-data-ai-exchange
 ---

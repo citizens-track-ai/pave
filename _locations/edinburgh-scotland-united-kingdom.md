@@ -1,16 +1,19 @@
 ---
 layout: generic
-title: Edinburgh, Scotland, United Kingdom
+title: "Edinburgh, Scotland, United Kingdom"
 airtable_id: c4679004b8cc00b9
 slug: edinburgh-scotland-united-kingdom
 # Name
-name: Edinburgh, Scotland, United Kingdom
+name: "Edinburgh, Scotland, United Kingdom"
 # Latitude
 latitude: 55.9533
 # Longitude
 longitude: -3.1883
 # Country Code
 country-code: GB
+# Cases
+cases:
+- building-platform-worker-power-with-participatory-data-science
 # Organisations
 organisations:
 - scottish-ai-alliance
@@ -24,15 +27,10 @@ organisations:
 - university-of-edinburgh
 - edinburgh-napier-university
 - the-workers-observatory
-# Cases
-cases:
-- building-platform-worker-power-with-participatory-data-science
 # Participants
 participants:
+- exploring-childrens-rights-and-ai
+- building-platform-worker-power-with-participatory-data-science
+- edinburgh-students-assembly-on-genai-in-higher-education
 - edinburgh-data-ai-exchange-stakeholders
-- exploring-childrens-rights-and-ai-classroom-workshops
-- exploring-childrens-rights-and-ai-survey
-- exploring-childrens-rights-and-ai-cross-school-group
-- building-platform-worker-power-with-participatory-data-science-worker-research-participants
-- edinburgh-students-assembly-on-genai-in-higher-education-students
 ---

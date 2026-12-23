@@ -1,8 +1,6 @@
 name: Deploy Staging
 
 on:
-  push:
-    branches: ["staging"]
   workflow_dispatch:
 
 permissions:
@@ -21,6 +19,16 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v5
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Generate Aggregated Cases JSON
+        run: |
+          pip install --quiet pyyaml pycountry-convert
+          python3 scripts/generate_cases_json.py
 
       - name: Setup Ruby
         uses: ruby/setup-ruby@v1
@@ -52,4 +60,3 @@ jobs:
           REMOTE_DIR: ${{ secrets.STAGING_REMOTE_DIR }}
         run: |
           rsync -avz --delete -e "ssh -i ~/.ssh/id_staging" _site/ "${SSH_USER}@${SSH_HOST}:${REMOTE_DIR}/"
-

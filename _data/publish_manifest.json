@@ -1,0 +1,1677 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-23T16:47:56.815Z",
+  "cases": {
+    "1": {
+      "caseId": 1,
+      "slug": "debiasme-participatory-ai-bias-mapping-with-k-12-educators-and-professionals",
+      "permId": "6da30126904d9433",
+      "title": "DeBiasMe: Participatory AI Bias Mapping with K-12 Educators and Professionals",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_participants/debiasme-participatory-ai-bias-mapping-with-k-12-educators-and-professionals-design-probe.md",
+        "_participants/debiasme-participatory-ai-bias-mapping-with-k-12-educators-and-professionals-inperson-survey.md",
+        "_resources/making-bias-explorable-for-metacognitive-scaffolding-and-shared-regulation-in-learning.md"
+      ]
+    },
+    "2": {
+      "caseId": 2,
+      "slug": "parakhai-participatory-ai-evaluation",
+      "permId": "bd29a56456c55fd9",
+      "title": "ParakhAI - Participatory AI Evaluation ",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_participants/parakhai-participatory-ai-evaluation-cultural-experts.md",
+        "_participants/parakhai-participatory-ai-evaluation-one-day-stakeholder-workshop.md",
+        "_participants/parakhai-participatory-ai-evaluation-working-group.md",
+        "_resources/ai-evaluation-community-workshop.md",
+        "_resources/parakhai-case-study.md",
+        "_resources/parakhai-concept-note-and-guidebook.md"
+      ]
+    },
+    "4": {
+      "caseId": 4,
+      "slug": "peoples-ai-panel-on-health-and-care",
+      "permId": "cd7a4c89dd6f2620",
+      "title": "People’s AI Panel on Health and Care",
+      "updatedAt": "2026-11-01T22:24:21Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-01T22:24:21Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_participants/peoples-ai-panel-on-health-and-care-public-advisors.md"
+      ]
+    },
+    "6": {
+      "caseId": 6,
+      "slug": "exploring-childrens-rights-and-ai",
+      "permId": "5f0fd43c4a76c2b1",
+      "title": "Exploring Children's Rights and AI",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_messages/adults-must-ensure-that-the-use-of-ai-does-not-have-a-negative-impact-on-any-childrens-rights-for-ex.md",
+        "_messages/ai-might-not-understand-neurodivergent-children-and-how-they-learn-in-different-ways-decision-makers.md",
+        "_messages/ai-should-be-in-the-curriculum-ai-will-be-a-part-of-all-childrens-lives-so-they-need-to-learn-and-un.md",
+        "_messages/ai-should-support-not-replace-teachers-teachers-understand-childrens-feelings-and-children-think-thi.md",
+        "_messages/children-feel-ai-cant-always-be-trusted-and-isnt-always-safe-more-child-friendly-information-about-a.md",
+        "_messages/children-have-the-right-to-be-included-to-have-a-say-and-to-be-listened-to-adults-need-to-ask-childr.md",
+        "_messages/companies-should-not-use-childrens-data-to-train-ai-systems-without-children-being-asked.md",
+        "_messages/lots-of-different-people-including-children-should-be-involved-in-ai-development-to-avoid-bias-they.md",
+        "_messages/more-children-should-know-about-ai-so-they-can-understand-whats-happening-when-they-use-it-this-will.md",
+        "_messages/teachers-can-use-ai-systems-to-help-make-learning-fun-children-learn-better-when-its-fun-teachers-sh.md",
+        "_messages/teachers-should-learn-about-ai-and-childrens-rights-to-support-childrens-learning-and-help-to-keep-t.md",
+        "_messages/there-should-be-rules-about-how-much-and-what-data-companies-are-allowed-to-gather-about-children-co.md",
+        "_participants/exploring-childrens-rights-and-ai-classroom-workshops.md",
+        "_participants/exploring-childrens-rights-and-ai-cross-school-group.md",
+        "_participants/exploring-childrens-rights-and-ai-survey.md",
+        "_resources/childrens-rights-and-ai-childrens-calls-to-action-findings-video.md",
+        "_resources/exploring-childrens-rights-and-ai-films.md",
+        "_resources/exploring-childrens-rights-and-ai-project-reports.md",
+        "_resources/exploring-childrens-rights-and-ai-stage-1.md",
+        "_resources/exploring-childrens-rights-and-ai-stage-2.md",
+        "_resources/exploring-childrens-rights-and-ai-surveys.md",
+        "_resources/exploring-childrens-rights-and-ai-teaching-pack.md",
+        "_resources/why-childrens-rights-matter-in-ai-a-resource-for-professionals.md"
+      ]
+    },
+    "7": {
+      "caseId": 7,
+      "slug": "cafe-ai",
+      "permId": "9995e3980752ab9e",
+      "title": "Café AI",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_messages/distrust-of-being-marketedforced-to-use-ai-solutions.md",
+        "_messages/policies-which-are-perceived-to-be-lacking-in-environmental-protection-such-as-the-construction-of-d.md",
+        "_messages/popular-fear-around-ai-not-just-from-elderly-participants-but-also-including-the-very-young-often-li.md",
+        "_participants/cafe-ai-french-citizens.md",
+        "_resources/cafe-ai-resources.md"
+      ]
+    },
+    "8": {
+      "caseId": 8,
+      "slug": "nationwide-deliberation-on-use-of-ai-in-high-schools",
+      "permId": "210a163f62e85dc8",
+      "title": "Nationwide Deliberation on Use of AI in High Schools",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_messages/a-majority-of-students-and-teachers-also-both-believed-that-students-should-be-allowed-to-use-ai-too.md",
+        "_messages/students-and-teachers-both-agreed-to-corrective-penalties-over-punitive-ones-when-students-violate-t.md",
+        "_messages/students-particularly-dont-just-fear-cheating-but-they-fear-losing-the-ability-to-think-even-more-so.md",
+        "_messages/teaching-subjects-is-not-a-schools-only-job-they-are-supposed-to-teach-you-how-to-be-a-good-person-a.md",
+        "_messages/the-most-supported-policy-proposal-amongst-both-students-and-teachers-was-that-schools-should-provid.md",
+        "_messages/we-are-not-going-to-be-able-to-avoid-this-the-sooner-we-provide-training-and-educate-teachers-and-he.md",
+        "_participants/nationwide-deliberation-on-use-of-ai-in-high-schools-online-surveys-and-small-group-online-discussio.md",
+        "_resources/educators-perspectives-on-ai-in-education-california-school-board-association-fact-sheet.md",
+        "_resources/student-and-teacher-deliberation-findings.md",
+        "_resources/student-deliberation-report-briefing-materials.md",
+        "_resources/student-perspectives-on-ai-in-education-california-school-board-association-fact-sheet.md"
+      ]
+    },
+    "9": {
+      "caseId": 9,
+      "slug": "alignment-assembly-on-culture-for-ai",
+      "permId": "1673ac1f58bf774f",
+      "title": "Alignment Assembly on Culture for AI",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_messages/environmental-responsibility-standards-should-be-developed-by-the-cultural-heritage-sector-as-a-requ.md",
+        "_messages/heritage-organisations-should-reject-partnerships-with-ai-companies-that-fail-to-comply-with-ethical.md",
+        "_messages/the-cultural-heritage-sector-should-develop-its-own-narrative-about-ai-ones-that-are-grounded-in-our.md",
+        "_participants/alignment-assembly-on-culture-for-ai-online-survey.md",
+        "_resources/alignment-paper-on-ai-and-the-data-space-for-cultural-heritage-boundary-setters-and-opportunity-seek.md"
+      ]
+    },
+    "11": {
+      "caseId": 11,
+      "slug": "participatory-harm-auditing-workbenches-and-methodologies-phawm",
+      "permId": "55a5310189635e87",
+      "title": "Participatory Harm Auditing Workbenches and Methodologies (PHAWM)  ",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_participants/participatory-harm-auditing-workbenches-and-methodologies-phawm-stakeholders-and-end-users.md",
+        "_resources/creating-an-effective-methodology-for-end-user-engagement-in-ai-auditing.md",
+        "_resources/empowering-stakeholders-with-participatory-auditing-of-predictive-ai-perspectives-from-end-users-and.md",
+        "_resources/phawm-launch-event.md",
+        "_resources/phawm-resources.md",
+        "_resources/responsible-ai-and-the-role-of-participatory-ai-auditing-webinar.md",
+        "_resources/what-should-an-auditing-system-for-predictive-ai-look-like.md"
+      ]
+    },
+    "12": {
+      "caseId": 12,
+      "slug": "bloom-project",
+      "permId": "946d2c03a1277448",
+      "title": "Bloom Project",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_participants/bloom-project-oregon-survey.md",
+        "_participants/bloom-project-utah-survey.md"
+      ]
+    },
+    "15": {
+      "caseId": 15,
+      "slug": "lets-talk-ai-a-people-centred-approach-to-ai-literacy",
+      "permId": "706eaa35b5ba6018",
+      "title": "Let's Talk AI: a people-centred approach to AI literacy",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_messages/a-social-impact-focused-ai-awareness-campaign-demonstrated-unexpected-educational-value-for-audience.md",
+        "_messages/ai-literacy-can-be-addressed-through-a-general-ai-awareness-raising-campaign-especially-when-it-is-d.md",
+        "_participants/lets-talk-ai-a-people-centred-approach-to-ai-literacy-100-people-were-consulted.md",
+        "_resources/dr-susan-oman-represents-sheffield-at-india-ai-impact-summit-2026.md",
+        "_resources/linkedin-post.md",
+        "_resources/project-website.md",
+        "_resources/uks-first-community-designed-ai-awareness-campaign-launched-by-university-of-sheffield-researchers.md",
+        "_resources/we-all-deserve-a-voice-in-how-ai-is-used.md"
+      ]
+    },
+    "17": {
+      "caseId": 17,
+      "slug": "disobedience-by-design-exposing-ideology-and-acceleration-in-automated-language-generation",
+      "permId": "129e5ddbef3f5b35",
+      "title": "Disobedience by Design: Exposing Ideology and Acceleration in Automated Language Generation",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_participants/disobedience-by-design-exposing-ideology-and-acceleration-in-automated-language-generation-artists.md",
+        "_resources/disobedience-by-design-exposing-ideology-and-acceleration-in-automated-language-generation.md"
+      ]
+    },
+    "18": {
+      "caseId": 18,
+      "slug": "ipposi-citizens-jury-on-ai-in-healthcare",
+      "permId": "1e40c3f4dcf5fe62",
+      "title": "IPPOSI Citizens’ Jury on AI in Healthcare",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_participants/ipposi-citizens-jury-on-ai-in-healthcare-jury-members.md",
+        "_participants/ipposi-citizens-jury-on-ai-in-healthcare.md"
+      ]
+    },
+    "19": {
+      "caseId": 19,
+      "slug": "policycraft-supporting-collaborative-and-participatory-policy-design-through-case-grounded-deliberat",
+      "permId": "47ea2b35874735f0",
+      "title": "PolicyCraft: Supporting Collaborative and Participatory Policy Design through Case-Grounded Deliberation",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_messages/participants-who-used-policycraft-found-it-easier-to-understand-why-people-agreed-or-disagreed-with.md",
+        "_messages/policies-developed-through-policycraft-achieved-greater-consensus-during-voting.md",
+        "_messages/policies-developed-through-policycraft-received-stronger-support.md",
+        "_participants/policycraft-supporting-collaborative-and-participatory-policy-design-through-case-grounded-deliberat.md",
+        "_resources/policycraft-supporting-collaborative-and-participatory-policy-design-through-case-grounded-deliberat.md"
+      ]
+    },
+    "20": {
+      "caseId": 20,
+      "slug": "botender-supporting-communities-in-collaboratively-designing-ai-agents-through-case-based-provocatio",
+      "permId": "2e9241af9eeeffca",
+      "title": "Botender: Supporting Communities in Collaboratively Designing AI Agents through Case-Based Provocations",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_participants/botender-supporting-communities-in-collaboratively-designing-ai-agents-through-case-based-provocatio.md",
+        "_resources/botender-supporting-communities-in-collaboratively-designing-ai-agents-through-case-based-provocatio.md"
+      ]
+    },
+    "22": {
+      "caseId": 22,
+      "slug": "marialab",
+      "permId": "15a4cf2718e157e0",
+      "title": "Marialab ",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_resources/feminist-infrastructures-and-community-networks.md"
+      ]
+    },
+    "23": {
+      "caseId": 23,
+      "slug": "expanding-perspectives-on-data-privacy-insights-from-rural-togo",
+      "permId": "199bb84ee3e8b625",
+      "title": "Expanding Perspectives on Data Privacy: Insights from Rural Togo",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_participants/expanding-perspectives-on-data-privacy-insights-from-rural-togo-semi-structured-interviews.md",
+        "_resources/record-37.md"
+      ]
+    },
+    "25": {
+      "caseId": 25,
+      "slug": "national-australian-citizens-jury-on-using-artificial-intelligence-in-healthcare",
+      "permId": "64bcf65336b93773",
+      "title": "National Australian Citizens’ Jury on Using Artificial Intelligence in Healthcare ",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_messages/encourage-and-consider-having-ai-software-in-health-be-free-and-open-source-software-to-ensure-trans.md",
+        "_messages/for-ai-systems-to-be-approved-in-australia-they-must-perform-equal-to-or-better-than-current-standar.md",
+        "_messages/it-is-important-that-ai-training-datasets-must-strive-to-be-adequately-representative-and-inclusive.md",
+        "_messages/our-recommendation-in-the-application-of-ai-in-health-care-is-that-it-must-be-continually-evaluated.md",
+        "_messages/our-recommendation-is-that-access-to-ai-in-health-care-must-be-the-universal-right-of-all-australian.md",
+        "_messages/research-assessing-the-performance-of-ai-screening-tools-should-reflect-real-world-clinical-practice.md",
+        "_messages/there-must-be-a-guideline-for-patient-rights-it-is-important-to-have-guidelines-that-are-inclusive-o.md",
+        "_messages/there-must-be-an-independent-decision-making-body-to-manage-the-charter-we-recommend-representation.md",
+        "_messages/upon-submission-to-the-regulator-an-ai-system-must-provide-information-on-its-intended-purpose-and-e.md",
+        "_messages/we-must-have-a-charter-for-ai-in-the-australian-health-system-and-services-the-charter-must-include.md",
+        "_messages/we-recommend-that-health-care-workers-must-be-trained-in-ai-systems-that-are-to-be-implemented-to-th.md",
+        "_messages/we-recommend-that-monitoring-auditing-and-reporting-be-made-mandatory-to-the-appropriate-governing-b.md",
+        "_messages/we-recommend-that-professional-bodies-must-have-clear-directions-regarding-the-use-and-intended-outc.md",
+        "_messages/we-recommend-that-research-used-to-underpin-the-use-of-ai-in-health-care-must-be-peer-assessed-in-an.md",
+        "_messages/we-recommend-that-there-is-a-comprehensive-and-fully-funded-community-education-program-this-will-en.md",
+        "_participants/national-australian-citizens-jury-on-using-artificial-intelligence-in-healthcare-national-australian.md",
+        "_resources/participant-information-booklet.md",
+        "_resources/peer-reviewed-article.md"
+      ]
+    },
+    "27": {
+      "caseId": 27,
+      "slug": "nonbainary-how-does-ai-depict-gender",
+      "permId": "959ab19329fd981f",
+      "title": "NonbAInary: How Does AI Depict Gender?",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_participants/nonbainary-how-does-ai-depict-gender-workshop.md",
+        "_resources/nonbainary-how-does-ai-depict-gender.md"
+      ]
+    },
+    "28": {
+      "caseId": 28,
+      "slug": "sheai",
+      "permId": "fe07b73572bb204a",
+      "title": "SheAI",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": []
+    },
+    "29": {
+      "caseId": 29,
+      "slug": "nyci-youth-juries-on-ai",
+      "permId": "ddbb25d1fffe10f6",
+      "title": "NYCI Youth Juries on AI",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_messages/ai-chatbots-companions-they-recommend-prohibiting-ai-chatbots-from-providing-health-advice-and-requi.md",
+        "_messages/ai-in-education-they-propose-a-publicly-owned-ethical-free-ai-chatbot-for-students-supporting-learni.md",
+        "_messages/ai-laws-regulation-their-recommendations-include-prohibiting-invasive-age-verification-methods-requi.md",
+        "_messages/ai-misinformation-radicalisation-the-jury-emphasises-the-need-for-ai-literacy-improved-watermarking.md",
+        "_messages/ai-the-environment-young-people-recognise-the-economic-importance-of-data-centres-but-are-deeply-con.md",
+        "_messages/ai-the-future-of-jobs-they-recommend-clearer-regulation-of-ai-use-by-employers-required-disclosure-w.md",
+        "_participants/nyci-youth-juries-on-ai-jurors.md",
+        "_resources/irish-young-people-decode-ai-verdicts-from-nycis-citizens-youth-juries.md"
+      ]
+    },
+    "30": {
+      "caseId": 30,
+      "slug": "bridging-policymakers-and-laypeoples-perspectives-on-genai-and-fpt",
+      "permId": "4f45ccdbb3428a3f",
+      "title": "Bridging Policymakers’ and Laypeople’s’ Perspectives on genAI and FPT",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_participants/bridging-policymakers-and-laypeoples-perspectives-on-genai-and-fpt-online-survey-laypeople.md",
+        "_participants/bridging-policymakers-and-laypeoples-perspectives-on-genai-and-fpt-online-survey-policymaker.md",
+        "_resources/academic-article-appendix-survey-design.md",
+        "_resources/academic-article.md"
+      ]
+    },
+    "31": {
+      "caseId": 31,
+      "slug": "paris-student-assembly-on-ai",
+      "permId": "f5a9d725e5d941ce",
+      "title": "Paris Student Assembly on AI",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_participants/paris-student-assembly-on-ai-students.md",
+        "_resources/case-study-using-harmonica.md"
+      ]
+    },
+    "32": {
+      "caseId": 32,
+      "slug": "digital-climate-technology-infrastructure-readiness-mapping-framework",
+      "permId": "81c0a470fcf442a4",
+      "title": "Digital Climate Technology Infrastructure Readiness Mapping Framework",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_resources/nature-article-publication.md"
+      ]
+    },
+    "34": {
+      "caseId": 34,
+      "slug": "peoples-ai-stewardship-summits",
+      "permId": "78f3a01651b5a6f0",
+      "title": "People's AI Stewardship Summits",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_messages/ai-must-benefit-everyone-ai-should-be-used-to-actively-reduce-inequalities-and-not-do-more-harm-thos.md",
+        "_messages/deliberating-future-of-ai-both-stakeholders-and-members-of-the-public-want-to-have-more-opportunitie.md",
+        "_messages/environmental-impacts-people-want-more-considerations-for-the-longer-term-impacts-of-ai-such-as-wate.md",
+        "_messages/for-the-first-time-i-have-experienced-the-raw-fears-and-some-hope-of-the-public-regarding-the-develo.md",
+        "_messages/human-oversight-and-connection-one-of-the-biggest-fears-was-ai-hindering-or-even-replacing-human-con.md",
+        "_messages/i-felt-respected-when-speaking-my-views-and-listened-to-by-stakeholders-i-felt-my-voice-and-opinion.md",
+        "_messages/it-has-been-truly-inspiring-to-hear-different-voices-thoughts-concerns-and-ideas-about-ai-and-how-it.md",
+        "_messages/regulation-robust-regulations-on-local-national-and-international-levels-for-safe-and-responsible-ai.md",
+        "_participants/peoples-ai-stewardship-summits-summit-public-participants.md",
+        "_participants/peoples-ai-stewardship-summits-summits-stakeholder-participants.md",
+        "_resources/belfast-summary-document.md",
+        "_resources/glasgow-summary-document.md",
+        "_resources/liverpool-summary-document.md",
+        "_resources/london-summary-document.md",
+        "_resources/public-opinions-on-ai-belfast-glasgow-liverpool-swansea-and-london.md",
+        "_resources/swansea-summary-document.md",
+        "_resources/talking-to-the-public-matters-when-developing-ai-the-academys-futures-and-dialogues-work.md"
+      ]
+    },
+    "36": {
+      "caseId": 36,
+      "slug": "human-in-the-loop-exploring-the-unintended-consequences-of-generative-ai-in-india",
+      "permId": "9b2387f71c689d2a",
+      "title": "Human in the Loop: Exploring the Unintended Consequences of Generative AI in India",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_participants/human-in-the-loop-exploring-the-unintended-consequences-of-generative-ai-in-india-foresight-workshop.md",
+        "_participants/human-in-the-loop-exploring-the-unintended-consequences-of-generative-ai-in-india-online-open-call.md",
+        "_resources/human-in-the-loop-digital-anthology.md"
+      ]
+    },
+    "37": {
+      "caseId": 37,
+      "slug": "data-against-feminicide",
+      "permId": "cb837176a4219108",
+      "title": "Data Against Feminicide",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_messages/the-sharing-of-experiences-and-the-digital-tools-that-were-developed-have-helped-to-expand-the-horiz.md",
+        "_participants/data-against-feminicide-participatory-ai-co-design-data-annotation-and-evaluation.md",
+        "_resources/data-activism-against-feminicide-co-designing-digital-tools-to-monitor-gender-related-violence-acros.md",
+        "_resources/data-activism-against-feminicide.md",
+        "_resources/data-against-feminicide-website.md"
+      ]
+    },
+    "39": {
+      "caseId": 39,
+      "slug": "belgian-citizens-panel-on-ai",
+      "permId": "f868a16fde8e3612",
+      "title": "Belgian Citizens Panel on AI",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_messages/al-should-serve-to-help-humans-not-replace-them-we-believe-that-people-should-not-only-have-the-last.md",
+        "_messages/encourage-research-for-the-development-of-ai.md",
+        "_messages/ensure-that-this-citizen-panel-is-followed-up.md",
+        "_messages/everyone-must-take-responsibility-for-adapting-individuals-employers-and-trade-unions-alike-ai-must.md",
+        "_messages/if-the-eu-and-its-member-states-invest-in-developing-a-european-al-and-bringing-it-to-market-to-elim.md",
+        "_messages/in-the-development-of-al-monopolies-are-not-sustainable-in-the-long-run-monopoly-puts-too-much-power.md",
+        "_messages/in-the-public-debate-and-on-the-political-agenda-about-the-development-of-al-systems-the-possible-so.md",
+        "_messages/invest-in-communication-about-ai.md",
+        "_messages/it-is-important-not-to-lose-our-human-soft-skills-the-focus-needs-to-be-on-young-people-who-are-alre.md",
+        "_messages/leave-no-one-behind.md",
+        "_messages/take-action-now-and-build-trust.md",
+        "_messages/the-ecological-footprint-also-needs-to-be-taken-into-account-in-the-development-of-ai-systems-this-i.md",
+        "_messages/the-eu-and-its-member-states-must-ensure-that-they-can-generate-sufficient-revenue-from-the-developm.md",
+        "_messages/the-eu-and-its-member-states-must-set-an-example-and-be-ambitious-in-order-to-have-as-much-influence.md",
+        "_messages/the-eu-must-be-prepared-to-cope-with-profound-economic-changes-and-allow-a-fresh-perspective-of-the.md",
+        "_messages/the-preference-of-this-citizen-panel-is-to-allow-multiple-european-companies-to-grow-we-propose-orga.md",
+        "_messages/the-vision-of-this-citizen-panel-is-that-the-eu-should-build-and-strengthen-its-position-in-the-worl-1.md",
+        "_messages/the-vision-of-this-citizen-panel-is-that-the-eu-should-build-and-strengthen-its-position-in-the-worl.md",
+        "_messages/use-ai-systems-in-scientific-research-to-get-results-faster.md",
+        "_messages/we-believe-that-a-number-of-global-agreements-on-the-development-and-application-of-al-are-called-fo.md",
+        "_messages/we-believe-that-deepfakes-and-fake-news-generated-by-al-are-untrustworthy-sources-of-information-and.md",
+        "_messages/we-need-to-understand-how-ai-works-to-understand-what-we-are-dealing-with-and-how-ai-is-applicable-t.md",
+        "_participants/belgian-citizens-panel-on-ai-citizen-panel.md",
+        "_resources/a-citizens-view-of-artificial-intelligence-within-the-eu.md",
+        "_resources/citizen-panel-closing-ceremony.md",
+        "_resources/citizen-panel-weekend-1.md",
+        "_resources/citizen-panel-weekend-2.md",
+        "_resources/citizen-panel-weekend-3.md"
+      ]
+    },
+    "40": {
+      "caseId": 40,
+      "slug": "snohomish-county-civic-assembly-on-ai",
+      "permId": "926a638e645651d7",
+      "title": "Snohomish County Civic Assembly on AI",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_participants/snohomish-county-civic-assembly-on-ai.md",
+        "_resources/httpswwwmehr-demokratiedeenmehr-wissencitizens-assembliesnewsdetails-viewtranslate-to-english-buerge.md"
+      ]
+    },
+    "41": {
+      "caseId": 41,
+      "slug": "ai-for-diabetes-prediction-prevention-ai4dpp",
+      "permId": "d08b285d352373bf",
+      "title": "AI for Diabetes Prediction & Prevention (AI4DPP)",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_participants/ai-for-diabetes-prediction-prevention-ai4dpp-people-with-t2d.md",
+        "_resources/published-peer-reviewed-scientific-paper.md"
+      ]
+    },
+    "42": {
+      "caseId": 42,
+      "slug": "odyssean-process-on-ai",
+      "permId": "48fcab7ab5d35b4a",
+      "title": "Odyssean Process (on AI)",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_participants/odyssean-process-on-ai-citizen-assembly.md",
+        "_resources/an-odyssey-launched-update-on-the-first-odyssean-process.md",
+        "_resources/documentary-trailer-human-intelligence.md",
+        "_resources/the-odyssean-process-an-innovative-approach-to-decision-making-for-an-uncertain-future.md",
+        "_resources/why-most-efforts-toward-democratic-ai-fall-short.md"
+      ]
+    },
+    "43": {
+      "caseId": 43,
+      "slug": "collective-intelligence-project-global-dialogues",
+      "permId": "cdbbe2331ba07ffd",
+      "title": "Collective Intelligence Project Global Dialogues",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_messages/52-of-people-welcome-ai-assistance-with-routine-but-important-choices-like-financial-and-educational.md",
+        "_messages/58-somewhat-or-strongly-trust-their-ai-chatbots-while-only-30-have-the-same-trust-in-their-elected-r.md",
+        "_messages/76-of-participants-favor-ai-tailored-to-their-local-contexts-highlighting-concerns-about-western-cen.md",
+        "_messages/86-of-participants-agree-ai-should-apologize-for-cultural-errors-explain-them-and-commit-to-learning.md",
+        "_messages/a-clear-pattern-emerges-concerns-about-ais-cultural-impact-run-deepest-outside-the-western-world-the.md",
+        "_messages/a-majority-notice-automation-replacing-human-interactions-frequently-439-weekly-307-daily.md",
+        "_messages/a-majority-of-people-around-the-world-believe-that-animals-have-rich-inner-lives-with-94-saying-that.md",
+        "_messages/a-strong-majority-714-feel-ai-has-already-made-their-daily-lives-noticeably-or-profoundly-better.md",
+        "_messages/ai-is-already-deeply-embedded-in-peoples-daily-lives-nearly-all-respondents-98-encounter-ai-systems.md",
+        "_messages/ai-is-highly-noticeable-in-daily-life-677-notice-it-daily-and-actively-used-both-at-work-492-use-it.md",
+        "_messages/an-overwhelming-global-consensus-exists-on-the-need-for-strict-regulation-with-849-of-respondents-ag.md",
+        "_messages/authenticity-705-use-ai-for-emotional-support-yet-most-dont-believe-ai-genuinely-cares-about-them-cr.md",
+        "_messages/consciousness-attribution-30-of-people-globally-have-at-some-point-thought-their-ai-chatbot-might-be.md",
+        "_messages/daily-emotional-dependency-149-use-ai-for-emotional-support-daily-with-an-additional-279-weekly-indi.md",
+        "_messages/forty-percent-of-respondents-believe-their-own-job-is-likely-to-be-automated-within-ten-years-but-on.md",
+        "_messages/loneliness-correlation-respondents-who-reported-higher-baseline-loneliness-are-more-likely-to-be-ope.md",
+        "_messages/nearly-half-of-respondents-47-say-the-primary-reason-to-share-ai-generated-wealth-globally-is-that-a.md",
+        "_messages/over-70-of-respondents-globally-prefer-a-decentralized-ai-future-this-preference-holds-steady-across.md",
+        "_messages/over-74-of-participants-worldwide-believe-ai-should-defer-to-human-wisdom-in-complex-ethical-cultura.md",
+        "_messages/preferences-for-formal-versus-casual-ai-interaction-styles-show-significant-regional-variation-repre.md",
+        "_messages/public-opinion-on-using-ai-to-understand-animals-is-largely-hopeful-477-and-curious-605-but-is-tempe.md",
+        "_messages/respondents-say-that-trustworthy-ai-relies-on-honesty-reliability-experience-empathy-clear-communica.md",
+        "_messages/romantic-relationships-54-find-ai-companions-acceptable-for-lonely-people-17-consider-ai-romantic-pa.md",
+        "_messages/the-question-of-who-owns-animal-generated-data-is-complex-there-is-no-agreement-on-whether-the-data.md",
+        "_messages/there-is-significant-public-support-629-for-granting-animals-a-voice-in-human-decision-making-though.md",
+        "_messages/when-it-comes-to-life-changing-decisions-requiring-moral-or-ethical-judgment-51-want-to-maintain-hum.md",
+        "_participants/collective-intelligence-project-global-dialogues-january-2025.md",
+        "_participants/collective-intelligence-project-global-dialogues-june-2025.md",
+        "_participants/collective-intelligence-project-global-dialogues-march-2025.md",
+        "_participants/collective-intelligence-project-global-dialogues-march-2026.md",
+        "_participants/collective-intelligence-project-global-dialogues-november-2024.md",
+        "_participants/collective-intelligence-project-global-dialogues-september-2025.md",
+        "_resources/project-methodology.md",
+        "_resources/project-website-1.md",
+        "_resources/windfall-trust-report.md"
+      ]
+    },
+    "44": {
+      "caseId": 44,
+      "slug": "citizens-assembly-on-ai-french-speaking-switzerland",
+      "permId": "ca7f35d7ea9ad196",
+      "title": "Citizen's Assembly on AI - French Speaking Switzerland",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_messages/adapt-and-strengthen-copyright-protection-within-a-basic-national-and-international-legal-framework.md",
+        "_messages/allow-the-author-to-refuse-the-use-and-modification-of-their-work-by-al.md",
+        "_messages/create-a-federal-task-force-composed-of-members-of-government-police-and-independent-experts-to-stre.md",
+        "_messages/create-a-label-that-guarantees-the-origin-of-outputs-example-swiss-valid-r-proving-human-creation-th.md",
+        "_messages/create-a-new-federal-office-for-al-and-new-technologies-to-define-and-implement-a-political-strategy.md",
+        "_messages/create-and-support-organizations-pools-of-experts-that-can-serve-as-reference-points-for-trainingawa.md",
+        "_messages/createpromoteinform-people-about-specific-local-events-for-a-broad-public-festivals-open-days-intera.md",
+        "_messages/dedicate-a-share-of-the-funds-provided-by-swiss-umbrella-organizations-and-other-professional-unions.md",
+        "_messages/develop-and-adopt-protective-measures-and-adapt-training-to-anticipate-the-evolution-of-the-world-of.md",
+        "_messages/encourage-and-rethink-career-transitions-notably-toward-new-al-related-professions-for-example-by-ad.md",
+        "_messages/encourage-and-support-associations-media-outlets-media-libraries-schools-adult-education-institution.md",
+        "_messages/ensure-sustainable-funding-dedicated-to-the-needs-of-al-research-and-development-for-example-epfl-et.md",
+        "_messages/federal-recognition-of-the-label-awareness-raising-and-support-financial-guidance-etc-for-its-dissem.md",
+        "_messages/implement-the-strategies-defined-by-political-bodies-by-putting-in-place-collaborations-between-poli.md",
+        "_messages/increase-funding-for-social-cultural-sporting-and-artistic-activities-local-sports-clubs-scouts-thea.md",
+        "_messages/issue-1-determine-the-degree-of-state-involvement-and-responsibility-in-ai-in-its-development-and-im.md",
+        "_messages/issue-2-democratize-access-to-ai-and-promote-equality-encourage-healthy-responsible-and-ethical-use.md",
+        "_messages/issue-3-prepare-the-world-of-work-for-the-ai-transition-with-regard-to-social-and-financial-protecti.md",
+        "_messages/issue-4-guarantee-the-origin-and-traceability-of-outputs-and-distinguish-what-comes-from-humans-from.md",
+        "_messages/issue-5-define-responsible-and-ethical-practices-for-ai-users-legal-entities-and-natural-persons-tha.md",
+        "_messages/put-in-place-educational-tools-and-awareness-courses-on-data-protection-scam-prevention-the-dangers.md",
+        "_messages/put-in-place-legislation-and-a-specific-independent-audit-body-that-verifies-ethical-compliance-and.md",
+        "_messages/strengthen-national-and-international-research-in-the-field-of-al-notably-on-technological-social-an.md",
+        "_messages/tax-or-levy-providers-that-generate-lasting-job-losses-because-of-al.md",
+        "_participants/citizens-assembly-on-ai-french-speaking-switzerland-assembly-group.md",
+        "_participants/citizens-assembly-on-ai-french-speaking-switzerland-online-survey.md",
+        "_resources/ai-good-servant-bad-master.md",
+        "_resources/citizens-assembly-on-artificial-intelligence-french-speaking-switzerland.md"
+      ]
+    },
+    "45": {
+      "caseId": 45,
+      "slug": "the-peoples-panel-on-ai",
+      "permId": "c303bcac18121f43",
+      "title": "The People's Panel on AI",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_messages/a-continued-national-conversation-on-ai-including-retaining-the-peoples-panel-to-keep-public-voice-l.md",
+        "_messages/a-global-governing-body-for-ai-to-bring-together-citizens-impartial-experts-and-governments-from-acr.md",
+        "_messages/a-safe-transition-with-training-to-support-people-into-a-world-of-work-alongside-ai-ensuring-no-one.md",
+        "_messages/a-system-of-governance-for-ai-in-the-uk-that-places-citizens-at-the-heart-of-decision-making-drawing.md",
+        "_messages/awareness-raising-about-ai-across-society-from-the-classroom-to-the-home-from-the-workplace-to-the-c.md",
+        "_messages/focus-on-inclusive-collaboration-to-set-out-a-vision-of-life-where-ai-is-used-to-enhance-and-balance.md",
+        "_messages/stakeholders-acting-with-transparency-at-all-times-an-example-of-this-might-include-a-black-box-flig.md",
+        "_participants/the-peoples-panel-on-ai-peoples-panel.md",
+        "_resources/detailed-findings-report.md",
+        "_resources/final-report-1.md",
+        "_resources/independent-evaluation.md",
+        "_resources/peoples-panel-video.md"
+      ]
+    },
+    "47": {
+      "caseId": 47,
+      "slug": "pair-in-action-co-creating-ai-inclusion-with-financially-disadvantaged-communities",
+      "permId": "83a9f933f25f1a95",
+      "title": "PAIR in Action: Co-Creating AI Inclusion with Financially Disadvantaged Communities",
+      "updatedAt": "2026-11-01T22:24:21Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-01T22:24:21Z",
+      "seededFromGit": true,
+      "linkedFiles": []
+    },
+    "48": {
+      "caseId": 48,
+      "slug": "global-ai-dialogues",
+      "permId": "272b6e6f3370faee",
+      "title": "Global AI Dialogues",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_messages/adaptable-regulations-and-guidelines-must-be-implemented-to-govern-illegal-or-unethical-genai-system.md",
+        "_messages/all-stakeholders-must-ensure-that-capacities-are-built-for-the-roll-out-of-genai-in-their-specific-c.md",
+        "_messages/appropriate-infrastructure-contributing-to-the-accessibility-of-genai-systems-must-be-ensured-on-dif.md",
+        "_messages/genai-industry-players-must-not-become-further-entrenched-as-monopolies-to-prevent-one-dimensional-d.md",
+        "_messages/genai-systems-should-only-be-released-if-their-outputs-are-of-high-quality-respecting-individuals-pr.md",
+        "_messages/german-participants-emphasized-the-need-for-industry-to-ensure-privacy-protection-and-informed-conse.md",
+        "_messages/german-participants-recommended-researchers-implement-best-practices-and-positive-use-cases-as-well.md",
+        "_messages/governments-must-ensure-sufficient-financial-resources-for-infrastructure-innovation-research-and-ed.md",
+        "_messages/interfaces-should-be-easy-to-navigate-and-system-designs-should-run-on-low-tech-devices-and-not-requ.md",
+        "_messages/japanese-participants-called-on-the-government-and-political-actors-to-create-standardized-guideline.md",
+        "_messages/japanese-participants-highlighted-companies-should-avoid-the-monopolization-of-information-and-provi.md",
+        "_messages/japanese-participants-requested-that-researchers-should-provide-high-quality-educational-content-als.md",
+        "_messages/models-must-only-be-trained-on-data-for-which-data-owners-have-given-explicit-and-informed-consent-w.md",
+        "_messages/nigerian-participants-emphasized-the-importance-of-bridging-the-digital-divide-by-providing-systems.md",
+        "_messages/nigerian-participants-suggested-the-government-could-foster-the-development-of-its-own-genai-tools-f.md",
+        "_messages/possibilities-for-public-discourse-and-participation-must-be-implemented-to-allow-different-stakehol.md",
+        "_messages/promote-awareness-of-the-use-of-genai-for-institutionalized-learning-and-teaching-for-counter-balanc.md",
+        "_messages/societies-must-be-supported-during-periods-of-rapid-change-eg-job-market-impact-caused-by-genai-soci.md",
+        "_messages/societies-require-genai-flagship-projects-that-manage-to-bridge-the-socio-technical-gap-and-showcase.md",
+        "_messages/taking-up-the-topic-of-awareness-it-is-relevant-to-emphasize-that-both-users-and-non-users-should-no.md",
+        "_messages/the-commitment-to-a-reflective-understanding-of-opportunities-and-risks-ensures-a-non-agitated-explo.md",
+        "_messages/the-promotion-of-genai-awareness-must-be-accompanied-by-providing-training-through-established-educa.md",
+        "_messages/to-ensure-adequate-support-and-education-and-the-use-of-genai-by-conscious-societies-programs-to-enh.md",
+        "_messages/to-ensure-the-accessibility-of-genai-to-all-people-the-tools-must-remain-financially-affordable.md",
+        "_messages/to-test-the-systems-open-source-code-should-be-released-or-systems-be-tested-in-sandboxes-tequ.md",
+        "_messages/when-developing-genai-systems-it-is-essential-to-respect-inclusivity-from-the-beginning-and-refrain.md",
+        "_participants/global-ai-dialogues-mini-public.md",
+        "_resources/about-the-global-ai-dialogues.md",
+        "_resources/anticipating-risks-and-identifying-governance-measures-for-the-use-of-genai-and-fpt-citizens-perspec.md",
+        "_resources/global-ai-dialogues-a-toolkit-for-facilitating-citizen-dialogues-on-ai.md",
+        "_resources/initiating-the-global-ai-dialogues-laypeople-perspectives-on-the-future-role-of-genai-in-society-fro.md",
+        "_resources/perspectives-from-the-global-ai-dialogues-in-mexico-bolivia-india-nigeria-japan-and-germany.md"
+      ]
+    },
+    "49": {
+      "caseId": 49,
+      "slug": "ai-and-human-development-a-qualitative-perspective-from-bangladesh",
+      "permId": "42c60a683c786a18",
+      "title": "AI and Human Development: A Qualitative Perspective from Bangladesh",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_participants/ai-and-human-development-a-qualitative-perspective-from-bangladesh-focus-group.md",
+        "_resources/ai-and-human-development-a-qualitative-perspective-from-bangladesh.md"
+      ]
+    },
+    "50": {
+      "caseId": 50,
+      "slug": "just-ai-just-land-socio-environmental-implications-of-data-centers-on-communities",
+      "permId": "68e460c5d4ff1ad0",
+      "title": "Just AI, Just Land: Socio-Environmental Implications of Data Centers on Communities",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_messages/ai-governance-cannot-stop-at-algorithms-for-people-living-near-data-centres-ai-is-experienced-throug.md",
+        "_messages/if-data-centers-are-treated-as-essential-like-milk-or-food-then-in-times-of-shortage-will-they-be-gi.md",
+        "_messages/local-farmers-said-ai-infrastructure-is-not-immaterial-it-is-experienced-through-land-water-and-live.md",
+        "_participants/just-ai-just-land-socio-environmental-implications-of-data-centers-on-communities-focus-group-discus.md",
+        "_participants/just-ai-just-land-socio-environmental-implications-of-data-centers-on-communities-semi-structured-in.md",
+        "_resources/data-land-livelihood-whose-digital-future-just-ai-just-land-factsheets.md",
+        "_resources/just-ai-just-land-perspectives-from-the-field.md",
+        "_resources/just-ai-just-land-socio-environmental-implications-of-data-centers-on-communities.md",
+        "_resources/what-should-we-know-and-what-should-we-ask-about-data-centers-a-citizen-awareness-module-to-understa.md"
+      ]
+    },
+    "51": {
+      "caseId": 51,
+      "slug": "youth-dialogue-on-generative-ai",
+      "permId": "576560632e75c3a0",
+      "title": "Youth dialogue on generative AI",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_messages/the-deepfakes-they-encounter-are-mostly-entertainment-oriented-1.md",
+        "_messages/they-are-concerned-that-deepfakes-could-undermine-trust-in-society-1.md",
+        "_messages/they-are-particularly-concerned-about-their-use-for-revenge-bullying-and-blackmail-1.md",
+        "_messages/they-find-it-worrying-that-deepfakes-can-be-used-to-misrepresent-people-1.md",
+        "_participants/youth-dialogue-on-generative-ai-europesay-method-youth-dialogue.md",
+        "_participants/youth-dialogue-on-generative-ai-stakeholder-workshop.md",
+        "_resources/educational-recourses.md",
+        "_resources/method-guide.md",
+        "_resources/results-from-stakeholder-workshop.md",
+        "_resources/youth-dialogue-report-pixie-version-with-results.md",
+        "_resources/youth-dialogue-report.md"
+      ]
+    },
+    "53": {
+      "caseId": 53,
+      "slug": "ai-atlarge",
+      "permId": "a0a0c118d6019a27",
+      "title": "AI AtLarge",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_participants/ai-atlarge-community-hubs.md"
+      ]
+    },
+    "55": {
+      "caseId": 55,
+      "slug": "an-ai-social-readiness-assessment-for-public-sector-ai",
+      "permId": "46e59f2ac4232954",
+      "title": "An AI Social Readiness Assessment for Public Sector AI",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_participants/an-ai-social-readiness-assessment-for-public-sector-ai-workshop-and-survey-participants.md",
+        "_resources/abstract.md",
+        "_resources/blog.md"
+      ]
+    },
+    "57": {
+      "caseId": 57,
+      "slug": "initiative-for-the-development-of-artificial-intelligence",
+      "permId": "054acc4481127db0",
+      "title": "Initiative for the Development of Artificial Intelligence ",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_resources/ai-impact-summit-outcome-paper.md",
+        "_resources/ai-pulse-bulletin-dinformation-sur-lintelligence-artificielle-premiere-edition.md",
+        "_resources/levolution-des-politiques-publiques-sur-lia.md",
+        "_resources/regulation-de-lia-en-afrique-francophone-frein-ou-catalyseur-dinnovation.md"
+      ]
+    },
+    "61": {
+      "caseId": 61,
+      "slug": "leverhulme-trust-funded-studentxgenai-project-student-experiences-of-genai-project",
+      "permId": "1b0f0daf6d567bc8",
+      "title": "Leverhulme Trust Funded StudentXGenAI Project (Student Experiences of GenAI Project )",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_participants/leverhulme-trust-funded-studentxgenai-project-student-experiences-of-genai-project-university-studen.md"
+      ]
+    },
+    "62": {
+      "caseId": 62,
+      "slug": "industry-wide-forum-on-ai-agents",
+      "permId": "433ceb81bba28f44",
+      "title": "Industry Wide Forum on AI Agents",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_messages/ai-agents-should-automatically-tailor-their-responses-to-the-users-culture-based-on-information-such.md",
+        "_messages/ai-agents-should-tailor-their-responses-to-different-cultures-or-regions.md",
+        "_messages/an-ai-agent-should-be-able-to-use-information-about-my-working-and-writing-style-in-order-to-be-a-go.md",
+        "_messages/an-ai-agent-should-be-able-to-use-my-shopping-history-in-order-to-be-a-good-personal-shopper.md",
+        "_messages/i-think-ai-agents-should-be-able-to-pay-on-my-behalf-for-the-kinds-of-tasks-that-i-specify.md",
+        "_messages/i-think-ai-agents-should-be-able-to-pay-on-my-behalf-only-when-i-explicitly-ask.md",
+        "_messages/i-want-to-use-an-ai-agent-at-work-if-it-helped-me-automate-repetitive-tasks-even-if-i-had-to-double.md",
+        "_messages/i-want-to-use-an-ai-agent-if-it-would-help-me-make-plans-even-if-it-meant-i-personally-considered-fe.md",
+        "_messages/low-risk-photos-i-would-trust-an-ai-agent-to-act-on-my-behalf-even-if-it-explained-to-me-how-it-was.md",
+        "_messages/when-making-purchases-ai-agents-should-prioritize-getting-user-consent-every-time-even-if-it-means-i.md",
+        "_messages/when-users-first-engage-with-ai-agents-agents-should-ask-users-about-their-cultural-norms-preference.md",
+        "_participants/industry-wide-forum-on-ai-agents.md",
+        "_resources/summary-report-of-findings.md"
+      ]
+    },
+    "63": {
+      "caseId": 63,
+      "slug": "co-designing-animated-videos-to-explain-large-language-models-and-their-use-in-healthcare-and-resear",
+      "permId": "580589d1121b607f",
+      "title": "Co-designing animated videos to explain large language models and their use in healthcare and research",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_messages/i-dont-come-from-a-very-educated-background-i-was-nervous-at-first-but-with-the-support-of-everyone.md",
+        "_messages/the-journey-is-combined-we-are-all-part-of-the-process-we-all-develop-together-and-learn-from-each-o.md",
+        "_messages/working-as-a-group-was-also-seen-as-beneficial-by-the-ppie-contributors-who-also-said-that-they-woul.md",
+        "_participants/co-designing-animated-videos-to-explain-large-language-models-and-their-use-in-healthcare-and-resear-1.md",
+        "_participants/co-designing-animated-videos-to-explain-large-language-models-and-their-use-in-healthcare-and-resear.md",
+        "_resources/co-designing-animated-videos-to-explain-large-language-models-and-their-use-in-healthcare-and-resear.md",
+        "_resources/project-output-how-are-large-language-models-llms-used-in-healthcare-and-research.md",
+        "_resources/project-output-what-are-llms-video.md"
+      ]
+    },
+    "64": {
+      "caseId": 64,
+      "slug": "brussels-ai-citizen-jury",
+      "permId": "c748dc71f490bb37",
+      "title": "Brussels AI Citizen Jury",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": []
+    },
+    "65": {
+      "caseId": 65,
+      "slug": "genzai",
+      "permId": "4fa0fd37fc65a96b",
+      "title": "Gen(Z)AI ",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_messages/accountability.md",
+        "_messages/create-a-standardized-age-verification-system-to-restrict-users-access-to-generative-ai-platforms-th.md",
+        "_messages/develop-enforceable-data-privacy-standards-that-require-that-platforms-and-ai-companies-prevent-purp.md",
+        "_messages/engagement-maximization.md",
+        "_messages/establish-a-funding-program-to-support-organizations-offering-critical-ai-literacy-programming-and-r.md",
+        "_messages/establish-a-new-independent-government-body-to-enforce-ai-safety-standards-conduct-systems-evaluatio.md",
+        "_messages/generational-stakes.md",
+        "_messages/genzai-allowed-me-to-engage-deeply-with-relevant-issues-of-my-generation-i-am-proud-of-the-work-we-h.md",
+        "_messages/genzai-was-an-extraordinary-opportunity-not-only-to-engage-as-a-youth-but-to-deliberate-discuss-and.md",
+        "_messages/give-people-copyright-over-their-own-features-and-likeness-and-create-an-online-regulator-to-enforce.md",
+        "_messages/impose-privacy-by-default-standards-for-all-ai-systems.md",
+        "_messages/individual-onus.md",
+        "_messages/introduce-measures-to-minimize-young-users-exposure-to-harmful-design-features-and-content-across-di.md",
+        "_messages/it-is-essential-to-gather-the-input-of-a-broader-share-of-the-population-given-that-decisions-about.md",
+        "_messages/mandate-accessible-flagging-capacity-for-users-require-platforms-to-regularly-report-these-instances.md",
+        "_messages/mandate-in-cases-where-age-assurance-is-used-that-companies-adhere-to-stronger-regulation-enforced-b.md",
+        "_messages/mandate-that-ai-platforms-address-the-addictive-design-of-ai-chatbots-by-requiring-measures-such-as.md",
+        "_messages/mandate-that-any-ai-platforms-accessible-to-children-including-in-educational-contexts-implement-saf.md",
+        "_messages/mandate-that-digital-platforms-explicitly-label-ai-generated-content-and-give-users-the-functionalit.md",
+        "_messages/mandate-that-platforms-and-ai-companies-implement-meaningful-and-informed-consent-mechanisms-to-user.md",
+        "_messages/mandate-that-platforms-implement-an-independent-third-party-authentication-mechanism-for-content-pos.md",
+        "_messages/mandate-that-platforms-monitor-flag-and-transparently-share-information-with-both-the-public-and-gov.md",
+        "_messages/mandate-that-social-media-platforms-and-search-engines-have-explicitly-and-easy-to-navigate-opt-out.md",
+        "_messages/require-that-platforms-introduce-standards-for-ai-recommendation-systems-and-data-profiling-processe.md",
+        "_messages/the-participation-deficit.md",
+        "_messages/transparency.md",
+        "_participants/genzai-canadian-youth.md",
+        "_participants/genzai-makeorg-online-platform.md",
+        "_resources/genzai-final-report.md",
+        "_resources/genzai-mini-documentary.md",
+        "_resources/makeorg-gen-z-ai-platform.md"
+      ]
+    },
+    "66": {
+      "caseId": 66,
+      "slug": "understanding-frontline-workers-and-unhoused-individuals-perspectives-on-ai-used-in-homeless-service",
+      "permId": "1f586a3ba2d55641",
+      "title": "Understanding Frontline Workers' and Unhoused Individuals' Perspectives on AI Used in Homeless Services",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_messages/mental-health-inpatient-and-all-of-these-things-have-significant-financial-tags-associated-with-them.md",
+        "_messages/most-times-people-that-do-the-kind-of-outreach-work-where-theyre-face-to-face-with-community-members.md",
+        "_messages/my-supervisor-always-says-the-model-developers-tell-him-dont-ask-whats-in-the-sausage.md",
+        "_messages/theres-just-no-way-for-a-computer-to-accurately-predict-somebodys-future-based-on-that-limited-data.md",
+        "_messages/what-does-it-mean-when-something-performs-better-whose-version-of-better-is-that.md",
+        "_participants/understanding-frontline-workers-and-unhoused-individuals-perspectives-on-ai-used-in-homeless-service-1.md",
+        "_participants/understanding-frontline-workers-and-unhoused-individuals-perspectives-on-ai-used-in-homeless-service.md",
+        "_resources/understanding-frontline-workers-and-unhoused-individuals-perspectives-on-ai-used-in-homeless-service.md"
+      ]
+    },
+    "67": {
+      "caseId": 67,
+      "slug": "dataset-onboarding-support-team-dost-for-bhashini-ai-kosh",
+      "permId": "33f9541ddac9e061",
+      "title": "Dataset Onboarding Support Team (DOST) for Bhashini & AI Kosh",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_participants/dataset-onboarding-support-team-dost-for-bhashini-ai-kosh-ai-dan-dataset-ambassador-network-fellows.md",
+        "_participants/dataset-onboarding-support-team-dost-for-bhashini-ai-kosh-government-departments-public-institutions.md",
+        "_participants/dataset-onboarding-support-team-dost-for-bhashini-ai-kosh-multilingual-dataset-contributors-and-ecos.md",
+        "_resources/civicsabha-20-multilingual-ai-roundtable-report.md",
+        "_resources/record-109.md"
+      ]
+    },
+    "69": {
+      "caseId": 69,
+      "slug": "generative-ai-in-education-have-your-say",
+      "permId": "3c565662d49f8ad8",
+      "title": "Generative AI in Education - Have Your Say",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_messages/build-student-agency-in-a-world-of-ai-young-people-hold-a-diversity-of-attitudes-towards-ai-and-its.md",
+        "_messages/embed-a-role-for-students-in-decision-making-on-ai-ai-for-education-should-be-co-designed-with-stude.md",
+        "_messages/students-are-concerned-about-the-mental-health-impacts-of-ai-they-do-not-want-ai-tools-to-be-involve.md",
+        "_messages/students-strongly-value-personal-attention-from-their-teachers-and-social-interaction-in-the-classro.md",
+        "_messages/students-suggested-that-ai-for-education-needs-a-school-mode-adequate-restrictions-and-tightly-defin.md",
+        "_messages/students-want-ai-tools-to-be-checked-for-safety-accuracy-and-fairness-before-they-are-used-in-the-cl.md",
+        "_messages/take-the-time-to-get-generative-ai-in-education-right-students-want-assurance-that-ai-is-accurate-an.md",
+        "_participants/generative-ai-in-education-have-your-say-school-students.md",
+        "_resources/generative-ai-in-education-have-your-say-report.md",
+        "_resources/generative-ai-in-education-student-video.md",
+        "_resources/generative-ai-in-education-workshop-in-a-box-toolkit.md",
+        "_resources/workshop-in-a-box-evaluation-report.md"
+      ]
+    },
+    "70": {
+      "caseId": 70,
+      "slug": "beyond-human-vs-machine-enabled-engagement-a-participatory-study-of-vernacular-language-access-at-a",
+      "permId": "966dc879918d7197",
+      "title": "Beyond Human vs. Machine-Enabled Engagement: A Participatory Study of Vernacular Language Access at a Jodhpur Heritage Museum",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_participants/beyond-human-vs-machine-enabled-engagement-a-participatory-study-of-vernacular-language-access-at-a.md"
+      ]
+    },
+    "71": {
+      "caseId": 71,
+      "slug": "women-in-ai-community-intelligence-session",
+      "permId": "df54847e7ebf8f77",
+      "title": "Women in AI - Community Intelligence Session",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_messages/ai-is-heavily-regulated-in-the-health-sector-but-not-in-others-a-reactive-approach-is-being-taken-el.md",
+        "_messages/black-communities-do-not-contribute-proportionately-to-ai-training-data-this-creates-disproportionat.md",
+        "_messages/foreseeable-harms-need-platforms-to-be-more-proactive-not-reactive.md",
+        "_messages/marginalised-communities-must-be-involved-from-the-beginning-of-ai-design-and-development.md",
+        "_messages/the-impact-of-ai-misuse-falls-disproportionately-on-women-from-underrepresented-and-marginalised-com.md",
+        "_messages/the-online-safety-act-should-explicitly-cover-ai-harm-impacting-vulnerable-people-particularly-women.md",
+        "_participants/women-in-ai-community-intelligence-session-women-from-black-and-global-majority-communities.md"
+      ]
+    },
+    "73": {
+      "caseId": 73,
+      "slug": "ai-and-disability-embedding-inclusion-and-accessibility-in-ai-systems",
+      "permId": "62a8b1b1686bf822",
+      "title": "AI and Disability: Embedding Inclusion and Accessibility in AI Systems",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_participants/ai-and-disability-embedding-inclusion-and-accessibility-in-ai-systems-multi-stakeholder-focus-group.md"
+      ]
+    },
+    "74": {
+      "caseId": 74,
+      "slug": "faust-shop-participatory-arts-performance",
+      "permId": "40acd61ab4d9a09d",
+      "title": "Faust-Shop Participatory Arts Performance ",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_participants/faust-shop-participatory-arts-performance-bcs-performance.md"
+      ]
+    },
+    "76": {
+      "caseId": 76,
+      "slug": "aiaaic",
+      "permId": "b4f05689ee802c68",
+      "title": "AIAAIC",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_participants/aiaaic-active-contributors.md",
+        "_resources/2024-activity-report.md",
+        "_resources/a-collaborative-human-centred-taxonomy-of-ai-algorithmic-and-automation-harms.md"
+      ]
+    },
+    "78": {
+      "caseId": 78,
+      "slug": "taiwan-ministry-of-digital-affairs-cip-democratizing-ai-futures",
+      "permId": "3ef16d86eb570d8f",
+      "title": "Taiwan Ministry of Digital Affairs & CIP: Democratizing AI Futures",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_messages/for-the-stakeholder-communities-closely-related-to-this-issue-ai-is-believed-to-upgrade-core-product.md",
+        "_messages/individuals-believe-ai-will-significantly-impact-working-conditions-and-rhythm-regardless-of-occupat.md",
+        "_messages/most-people-believe-regulations-must-be-clear-at-the-national-governance-level-so-that-innovation-re.md",
+        "_participants/taiwan-ministry-of-digital-affairs-cip-democratizing-ai-futures-experts-and-volunteers.md",
+        "_participants/taiwan-ministry-of-digital-affairs-cip-democratizing-ai-futures-netizens.md",
+        "_resources/httpsmodagovtwenmajor-policiesalignment-assemblies2023-ideathon1459.md",
+        "_resources/httpspolistwreportr8x8ffn5fe7ktnwrhdkar.md",
+        "_resources/httpstttc2modagovtwgenailangus.md"
+      ]
+    },
+    "81": {
+      "caseId": 81,
+      "slug": "deliberative-polling-on-utilizing-ai-to-enhance-information-integrity",
+      "permId": "403f7c57238ab843",
+      "title": "Deliberative Polling on Utilizing AI to Enhance Information Integrity",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_participants/deliberative-polling-on-utilizing-ai-to-enhance-information-integrity-deliberation-assembly-particip.md",
+        "_participants/deliberative-polling-on-utilizing-ai-to-enhance-information-integrity-survey-participants.md"
+      ]
+    },
+    "82": {
+      "caseId": 82,
+      "slug": "imaginative-intelligences-hollywood-edition",
+      "permId": "564748a27ac5a9e4",
+      "title": "Imaginative Intelligences- Hollywood Edition",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_messages/ai-accelerates-output-but-displaces-process.md",
+        "_messages/ai-challenges-the-moral-and-economic-logic-of-creation.md",
+        "_messages/ai-has-the-power-to-randomizeor-homogenize-machine-intelligence-is-systemic-not-sentient.md",
+        "_messages/an-artist-has-a-value-based-on-their-style-their-worldview-the-themes-that-they-keep-on-coming-to-is.md",
+        "_messages/build-for-process-not-just-output.md",
+        "_messages/creative-labor-is-increasingly-precarious-and-devalued.md",
+        "_messages/design-for-the-whole-creative-ecosystem.md",
+        "_messages/encourage-randomness-and-glitchiness.md",
+        "_messages/generative-ai-is-the-latest-development-in-the-trend-towards-a-frictionless-world.md",
+        "_messages/human-uniqueness-lies-in-legacy-and-interpretation.md",
+        "_messages/if-you-have-to-pay-to-be-in-the-space-that-protects-your-humanity-what-the-hells-the-point.md",
+        "_messages/keep-friction-in-the-creative-flow.md",
+        "_messages/make-ai-transparent-and-conversational.md",
+        "_messages/participant-ai-is-not-going-to-replace-or-displace-people-who-make-art-or-creativity-but-it-is-defin.md",
+        "_messages/protect-lineage-and-give-credit.md",
+        "_messages/put-human-purpose-at-the-center.md",
+        "_messages/resistance-is-not-rejection-but-redesign.md",
+        "_messages/simulation-is-not-experience-tactile-interactions-are-irreplaceable.md",
+        "_messages/so-theres-this-concept-of-the-broken-telephone-if-i-say-one-thing-i-tell-to-that-person-they-tell-it.md",
+        "_messages/the-current-technology-allowed-people-like-me-to-be-able-to-write-orchestral-music-without-having-th.md",
+        "_messages/the-role-of-the-artist-is-shifting-from-maker-to-editor-curator-or-systems-designer.md",
+        "_messages/value-deliberate-slowness-and-depth.md",
+        "_participants/imaginative-intelligences-hollywood-edition-gig-workers-freelancers-union-reps-media-executives-info.md",
+        "_resources/hollywoods-8-rules-for-ai.md",
+        "_resources/pairs2026-imaginative-intelligences.md"
+      ]
+    },
+    "85": {
+      "caseId": 85,
+      "slug": "making-good-insights-on-ai-and-public-good-from-diverse-uk-communities",
+      "permId": "f9fb151bfc52e5c1",
+      "title": "Making Good:  Insights on AI and public good from diverse UK communities ",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_messages/can-ai-fix-any-issue-if-profit-is-at-the-heart-of-it.md",
+        "_messages/future-focused-and-ambitious-ai-should-advance-humanitys-needs-recognising-children-and-future-gener.md",
+        "_messages/pro-social-and-equitable-ai-should-be-public-and-person-centred-and-supportive-of-individual-needs-t.md",
+        "_messages/public-good-is-a-community-that-is-together-that-you-can-support-and-rely-on.md",
+        "_messages/relational-and-ethical-ai-should-care-for-human-and-community-needs.md",
+        "_messages/responsibly-deployed-ai-should-be-used-considerately-and-only-where-necessary-and-effective.md",
+        "_messages/the-benefits-of-ai-hold-so-much-potential.md",
+        "_participants/making-good-insights-on-ai-and-public-good-from-diverse-uk-communities-community-participants-recrui.md",
+        "_resources/making-good-insights-on-ai-and-public-good-from-diverse-uk-communities.md"
+      ]
+    },
+    "87": {
+      "caseId": 87,
+      "slug": "norwegian-public-sector-ai-deliberative-poll",
+      "permId": "fecc99fc79b08174",
+      "title": "Norwegian Public Sector AI Deliberative Poll",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": []
+    },
+    "88": {
+      "caseId": 88,
+      "slug": "a-pilot-public-dialogue-exploring-views-towards-the-development-and-use-of-ai-trained-on-sensitive-d",
+      "permId": "d2bcaed405a29235",
+      "title": "A pilot public dialogue exploring views towards the development and use of AI trained on sensitive data",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_resources/dare-uk-a-pilot-public-dialogue-exploring-views-towards-the-development-and-use-of-ai-trained-on-sen.md"
+      ]
+    },
+    "89": {
+      "caseId": 89,
+      "slug": "learning-from-thick-big-data-on-algorithmic-failures-a-case-study-of-survivor-led-participatory-ai-d",
+      "permId": "4e9af4412ad21ae5",
+      "title": "Learning from Thick–Big Data on Algorithmic Failures: A Case Study of Survivor-Led Participatory AI Development for Safer Moderation in South Asia",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_participants/learning-from-thick-big-data-on-algorithmic-failures-a-case-study-of-survivor-led-participatory-ai-d.md",
+        "_resources/citation.md",
+        "_resources/in-person-showcase.md",
+        "_resources/pitch-asia-safety-showcase.md",
+        "_resources/prevention-by-design.md",
+        "_resources/voice-valor-design-sprint-photos.md",
+        "_resources/voice-valor-introduction-and-platform-video.md",
+        "_resources/voicevalor-toxicity-classifier-screenshots.md",
+        "_resources/vv-advocacy-toolkit.md"
+      ]
+    },
+    "92": {
+      "caseId": 92,
+      "slug": "meta-community-forum-on-ai-wearables",
+      "permId": "35ed646f1bace9ee",
+      "title": "Meta Community Forum on AI Wearables",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_participants/meta-community-forum-on-ai-wearables-us-and-india.md"
+      ]
+    },
+    "93": {
+      "caseId": 93,
+      "slug": "building-platform-worker-power-with-participatory-data-science",
+      "permId": "24ec91ec7f77b1ae",
+      "title": "Building Platform Worker Power with Participatory Data Science",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_messages/i-really-think-through-this-movement-we-can-bring-a-revolution-in-the-industry-and-we-can-get-the-fa.md",
+        "_messages/if-we-are-serious-in-our-commitment-to-making-edinburgh-a-safer-and-fairer-city-to-work-in-where-wor.md",
+        "_messages/ive-been-a-cycle-courier-for-the-past-six-years-and-ive-seen-the-whole-development-of-these-algorith.md",
+        "_messages/the-collective-is-very-useful-to-organise-us-to-have-a-voice-i-think-that-we-alls-hare-the-same-thou.md",
+        "_messages/they-time-you-for-every-second-you-are-working-and-if-the-time-you-take-doesnt-match-with-the-time-t.md",
+        "_messages/uber-and-deliveroo-are-for-the-first-time-you-know-reporting-profit-and-theyre-paying-the-lowest-rat.md",
+        "_participants/building-platform-worker-power-with-participatory-data-science-worker-research-participants.md",
+        "_resources/digital-worker-inquiry-and-the-critical-potential-of-participatory-worker-data-science-for-on-demand.md",
+        "_resources/organising-a-worker-led-survey.md"
+      ]
+    },
+    "94": {
+      "caseId": 94,
+      "slug": "citizens-council-on-ai-and-freedom-burgerrat-ki-und-freiheit",
+      "permId": "1da950a2c18a8d44",
+      "title": "Citizens' Council on \"AI and Freedom\" (Bürgerrat \"KI und Freiheit\")",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_participants/citizens-council-on-ai-and-freedom-burgerrat-ki-und-freiheit-baden-wurttemberg-residents.md",
+        "_resources/httpsrhetaiwp-contentuploads202504digital-policy-paper-rhet-einzelseitenpdf.md"
+      ]
+    },
+    "95": {
+      "caseId": 95,
+      "slug": "designing-responsible-ai-systems-with-indigenous-communities-a-participatory-approach-for-the-himba",
+      "permId": "18f94077e60b08db",
+      "title": "Designing Responsible AI Systems with Indigenous Communities: A Participatory Approach for the Himba and San Communities in Namibia",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_messages/embed-learning-and-capacity-building-as-core-design-outcomes.md",
+        "_messages/ground-transparency-in-culturally-meaningful-metaphors.md",
+        "_messages/treat-ai-systems-as-evolving-collaborators-rather-than-fixed-tools.md",
+        "_participants/designing-responsible-ai-systems-with-indigenous-communities-a-participatory-approach-for-the-himba.md",
+        "_resources/designing-responsible-ai-with-indigenous-communitiestowards-participatory-ai-with-ovahimba-and-san-p.md",
+        "_resources/httpsdlacmorgdoifull10114537966243796667.md"
+      ]
+    },
+    "97": {
+      "caseId": 97,
+      "slug": "chilean-national-ai-policy-participatory-design-and-update",
+      "permId": "91a93e4c82cdaa1b",
+      "title": "Chilean National AI Policy Participatory Design and Update",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_messages/2024-consultation-respondents-asked-for-stronger-governance-regulation-and-accountability-their-comm.md",
+        "_messages/2024-consultation-respondents-raised-new-concerns-linked-to-generative-ai-they-highlighted-children.md",
+        "_messages/2024-consultation-respondents-said-inclusion-should-go-beyond-gender-alone-comments-supported-gender.md",
+        "_messages/participants-said-ai-policy-requires-public-literacy-not-only-expert-capacity-regional-participants.md",
+        "_messages/participants-said-ai-should-improve-work-rather-than-simply-replace-workers-in-regional-discussions.md",
+        "_messages/participants-said-chile-should-build-human-capabilities-alongside-infrastructure-consultation-respon.md",
+        "_messages/participants-said-privacy-consent-and-data-governance-must-be-central-regional-participants-asked-qu.md",
+        "_messages/ram-participants-said-ai-in-health-and-education-should-complement-human-roles-participants-saw-oppo.md",
+        "_messages/ram-participants-saw-ai-as-an-opportunity-for-better-public-policy-but-warned-about-democratic-risks.md",
+        "_messages/regional-participants-said-ai-should-respond-to-territorial-needs-in-the-aysen-regional-roundtable-p.md",
+        "_participants/chilean-national-ai-policy-participatory-design-and-update-draft-consultation.md",
+        "_participants/chilean-national-ai-policy-participatory-design-and-update-final-public-consultation-for-the-2024-ai.md",
+        "_participants/chilean-national-ai-policy-participatory-design-and-update-ram-multi-stakeholder-thematic-discussion.md",
+        "_participants/chilean-national-ai-policy-participatory-design-and-update-regional-tables.md",
+        "_participants/chilean-national-ai-policy-participatory-design-and-update-self-convocated-roundtables.md",
+        "_resources/chile-artificial-intelligence-readiness-assessment-report.md",
+        "_resources/informe-de-resultados-2024.md",
+        "_resources/supporting-participation-processes-using-nlp-in-constrained-resources-settings.md",
+        "_resources/webinars-ia.md"
+      ]
+    },
+    "98": {
+      "caseId": 98,
+      "slug": "institutional-deliberative-democracy-for-educational-ai-ethics",
+      "permId": "1bf9a15baeb31ca7",
+      "title": "Institutional Deliberative Democracy for Educational AI Ethics",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": []
+    },
+    "99": {
+      "caseId": 99,
+      "slug": "kalinga-iksp-and-ai-policy-ordinance",
+      "permId": "5ed6f940d23b6925",
+      "title": "Kalinga IKSP and AI Policy Ordinance",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_messages/indigenous-communities-in-neighbouring-areas-of-the-cordillera-have-expressed-interest-in-adapting-t.md",
+        "_messages/the-indigenous-peoples-mandatory-representation-described-the-ordinance-as-essential-and-game-changi.md",
+        "_participants/kalinga-iksp-and-ai-policy-ordinance-kalinga-community-elders-and-indigenous-knowledge-holders-along.md",
+        "_resources/linkedin-post-1.md"
+      ]
+    },
+    "100": {
+      "caseId": 100,
+      "slug": "a-framework-for-national-dialogues-on-frontier-technologies",
+      "permId": "251e9b19dec9b011",
+      "title": "A Framework for National Dialogues on Frontier Technologies",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_messages/maintaining-values-and-integrity-one-consistent-theme-was-a-strong-desire-to-ensure-that-moroccan-va.md",
+        "_messages/people-consulted-in-the-corporate-zone-of-asuncion-presumably-a-more-affluent-demographic-were-gener.md",
+        "_messages/strong-desire-for-ai-training-another-theme-was-the-importance-of-access-to-training-on-ai-while-the.md",
+        "_participants/a-framework-for-national-dialogues-on-frontier-technologies-association-positive-students-activists.md",
+        "_participants/a-framework-for-national-dialogues-on-frontier-technologies-association-that-brings-together-stakeho.md",
+        "_participants/a-framework-for-national-dialogues-on-frontier-technologies-grassroots-org-heads-of-the-ngos.md",
+        "_participants/a-framework-for-national-dialogues-on-frontier-technologies-grassroots-org-students.md",
+        "_participants/a-framework-for-national-dialogues-on-frontier-technologies-in-person-focus-group.md",
+        "_participants/a-framework-for-national-dialogues-on-frontier-technologies-ngo-dedicated-to-the-economic-and-social.md",
+        "_participants/a-framework-for-national-dialogues-on-frontier-technologies-online-focus-group.md",
+        "_participants/a-framework-for-national-dialogues-on-frontier-technologies-online-surveys.md",
+        "_participants/a-framework-for-national-dialogues-on-frontier-technologies-street-consultations.md",
+        "_participants/a-framework-for-national-dialogues-on-frontier-technologies-union-for-educators-in-morocco-marginali.md",
+        "_resources/a-framework-for-national-dialogues-on-frontier-technologies-background-report.md",
+        "_resources/a-framework-for-national-dialogues-on-frontier-technologies-understanding-global-south-perspectives.md"
+      ]
+    },
+    "103": {
+      "caseId": 103,
+      "slug": "children-global-ai-summit-on-africa",
+      "permId": "8e3ea19b0e339084",
+      "title": "Children Global AI Summit on Africa",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_messages/ai-can-bridge-accessibility-gaps-such-as-providing-voice-assisted-technology-for-visually-impaired-c.md",
+        "_messages/ai-companies-implement-child-centered-guidelines-including-safety-by-design-and-parental-controls-an.md",
+        "_messages/ai-decision-making-is-currently-dominated-by-governments-tech-companies-and-researchers-but-children.md",
+        "_messages/ai-literacy-programs-should-be-integrated-into-education-systems-to-equip-children-with-the-knowledg.md",
+        "_messages/ai-transparency-to-ensure-children-and-families-understand-how-ai-systems-are-designed-and-process-a.md",
+        "_messages/children-have-innovative-ideas-that-can-drive-ai-solutions-for-community-challenges-if-given-the-opp.md",
+        "_messages/dedicated-platforms-child-advisory-committees-and-capacity-building-initiatives-should-be-establishe.md",
+        "_messages/encourage-the-responsible-and-ethical-use-of-ai-in-ways-that-foster-inclusion-innovation-and-social.md",
+        "_messages/enhance-digital-safety-measures-by-ensuring-ai-is-developed-safely-implementing-parental-controls-mi.md",
+        "_messages/establish-ethical-ai-regulations-and-guidelines-that-prioritize-fairness-safety-and-child-rights-whi.md",
+        "_messages/guarantee-free-and-equitable-internet-access-so-that-all-children-regardless-of-their-background-can.md",
+        "_messages/implement-ai-education-in-schools-and-provide-learning-resources-to-equip-children-with-future-ready.md",
+        "_messages/increase-engaging-ai-learning-tools-such-as-ai-based-educational-games-and-interactive-platforms-to.md",
+        "_messages/promote-safe-inclusive-and-accessible-ai-by-ensuring-ai-policies-consider-all-children-especially-th.md",
+        "_messages/recognize-and-integrate-childrens-voices-in-ai-governance-by-developing-child-inclusive-and-rights-r.md",
+        "_messages/regulations-that-prevent-ai-generated-bias-manipulation-and-ensure-fair-representation-of-all-commun.md",
+        "_messages/stronger-data-protection-policies-to-safeguard-childrens-data-by-design-and-default.md",
+        "_messages/there-is-a-need-for-africa-specific-ai-development-including-local-language-integration-and-cultural.md",
+        "_participants/children-global-ai-summit-on-africa-young-participants.md",
+        "_resources/children-call-for-voice-in-ai-future-at-groundbreaking-summit-in-kigali.md",
+        "_resources/childrens-global-ai-summit-on-africa-video.md",
+        "_resources/outcome-statement-children-global-ai-summit-on-africa.md"
+      ]
+    },
+    "105": {
+      "caseId": 105,
+      "slug": "meta-generative-ai-community-forum",
+      "permId": "fda8a7f843d29037",
+      "title": "Meta Generative AI Community Forum",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_participants/meta-generative-ai-community-forum-community-forum.md",
+        "_resources/meta-blog-post-about-the-community-forum.md",
+        "_resources/meta-community-forum-results-analysis-april-2024.md",
+        "_resources/metas-community-forum-on-ai-bringing-the-public-into-online-governance.md"
+      ]
+    },
+    "107": {
+      "caseId": 107,
+      "slug": "ai-multiply-targeting-everyday-decision-makers-in-research-early-career-researcher-and-patient-and-p",
+      "permId": "c0718c8e28407c2e",
+      "title": "AI MULTIPLY - Targeting everyday decision makers in research: early career researcher and patient and public involvement and engagement collaboration in an AI-in-healthcare project",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_messages/dedicated-ecr-meet-ppie-sessions-created-a-more-direct-route-for-public-input-into-ai-research.md",
+        "_messages/early-stage-technical-decisions-are-not-merely-technical.md",
+        "_messages/ppie-needs-to-reach-everyday-decision-makers-not-only-senior-researchers.md",
+        "_messages/the-model-was-useful-but-not-frictionless-the-paper-notes-several-limitations-the-sessions-began-nea.md",
+        "_messages/the-sessions-led-to-concrete-changes-in-ai-research-practice-evidence-includes-ecrs-adding-lifestyle.md",
+        "_participants/ai-multiply-targeting-everyday-decision-makers-in-research-early-career-researcher-and-patient-and-p.md",
+        "_resources/poster-for-targeting-everyday-decision-makers-in-research-early-career-researcher-and-patient-and-pu.md",
+        "_resources/targeting-everyday-decision-makers-in-research-early-career-researcher-and-patient-and-public-involv.md"
+      ]
+    },
+    "108": {
+      "caseId": 108,
+      "slug": "engaged-california-impact-of-ai-on-work",
+      "permId": "20b61c49bbc6cb1a",
+      "title": "Engaged California: Impact of AI on Work",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_messages/hold-ai-companies-accountable-for-the-harm-they-cause.md",
+        "_messages/protect-people-and-the-environment-from-the-resource-needs-of-ai.md",
+        "_messages/set-rules-for-where-ai-can-be-used-safely.md",
+        "_participants/engaged-california-impact-of-ai-on-work-govocal-online-engagement.md",
+        "_participants/engaged-california-impact-of-ai-on-work-online-discussion-participants.md",
+        "_resources/final-report.md",
+        "_resources/linked-in-announcements.md"
+      ]
+    },
+    "113": {
+      "caseId": 113,
+      "slug": "meta-community-forum-on-proactive-agents",
+      "permId": "aa893b222f977a3b",
+      "title": "Meta Community Forum on Proactive Agents",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_participants/meta-community-forum-on-proactive-agents-community-forum-participants.md",
+        "_resources/meta-community-forum-results-analysis.md"
+      ]
+    },
+    "114": {
+      "caseId": 114,
+      "slug": "we-the-internet",
+      "permId": "6420c15b446b7828",
+      "title": "We the Internet",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_messages/across-all-themes-citizens-strongly-backed-multistakeholder-global-science-based-governance-and-saw.md",
+        "_messages/citizens-said-their-own-understanding-of-ai-was-not-high-enough-for-a-fully-informed-debate-and-judg.md",
+        "_messages/citizens-set-two-clear-priorities-for-ai-it-should-be-used-for-the-common-good-and-its-governance-sh.md",
+        "_messages/citizens-worldwide-said-ai-is-a-powerful-tool-that-needs-careful-stewardship-rejecting-both-naive-en.md",
+        "_messages/on-data-citizens-said-a-data-driven-society-could-be-positive-only-under-conditions-data-tied-to-hum.md",
+        "_messages/on-disinformation-citizens-ranked-education-as-the-most-urgent-and-effective-remedy-ahead-of-human-c.md",
+        "_participants/we-the-internet-citizens.md",
+        "_participants/we-the-internet-stakeholders.md",
+        "_resources/global-citizens-dialogue-we-the-internet.md"
+      ]
+    },
+    "115": {
+      "caseId": 115,
+      "slug": "going-places-participatory-localized-red-teaming-for-text-to-image-safety-in-the-global-south",
+      "permId": "b2fbfdfcb7e45c37",
+      "title": "Going PLACES: Participatory Localized Red Teaming for Text-to-Image Safety in the Global South",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_messages/we-observe-unique-adversarial-patterns-enabled-by-local-cultural-and-linguistic-nuances-and-distinct.md",
+        "_participants/going-places-participatory-localized-red-teaming-for-text-to-image-safety-in-the-global-south-red-te.md"
+      ]
+    },
+    "116": {
+      "caseId": 116,
+      "slug": "mtst-technology-hub-building-popular-digital-sovereignty-through-community-led-technology",
+      "permId": "0b9e54c4a3314e51",
+      "title": "MTST Technology Hub: Building Popular Digital Sovereignty Through Community-Led Technology",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_resources/building-worker-owned-technologies-in-latin-america-shared-learning-intersectionality-and-collective.md"
+      ]
+    },
+    "118": {
+      "caseId": 118,
+      "slug": "collaborative-ai-governance-for-tomorrows-democracies-1",
+      "permId": "938ad1f7a4de8079",
+      "title": "Collaborative AI Governance for Tomorrow's Democracies",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_participants/collaborative-ai-governance-for-tomorrows-democracies-informal-consultation.md",
+        "_participants/collaborative-ai-governance-for-tomorrows-democracies-online-co-creation-on-our-participatory-platfo.md",
+        "_participants/collaborative-ai-governance-for-tomorrows-democracies-stakeholder-interviews.md",
+        "_participants/collaborative-ai-governance-for-tomorrows-democracies-virtual-workshop.md",
+        "_resources/collaborative-governance-for-tomorrows-democracies.md",
+        "_resources/participatory-ai-forging-shared-frameworks-for-action.md",
+        "_resources/power-to-shape-cso-voices-on-ai.md"
+      ]
+    },
+    "119": {
+      "caseId": 119,
+      "slug": "wikibench-community-driven-data-curation-for-ai-evaluation-on-wikipedia",
+      "permId": "db79bac88c75d88e",
+      "title": "Wikibench: Community-Driven Data Curation for AI Evaluation on Wikipedia",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_participants/wikibench-community-driven-data-curation-for-ai-evaluation-on-wikipedia-wikipedians.md",
+        "_resources/wikibench-community-driven-data-curation-for-ai-evaluation-on-wikipedia.md"
+      ]
+    },
+    "121": {
+      "caseId": 121,
+      "slug": "favel-ia",
+      "permId": "063bf401351e1e8a",
+      "title": "Favel IA ",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_participants/favel-ia-workshop.md",
+        "_resources/favel-ia-conceptual-notes-for-policy-makers-and-regulators.md"
+      ]
+    },
+    "124": {
+      "caseId": 124,
+      "slug": "making-ai-transparent-and-accountable-by-rappler",
+      "permId": "eeca5bd2ab49a703",
+      "title": "Making AI Transparent and Accountable by Rappler",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_participants/making-ai-transparent-and-accountable-by-rappler-aidialogue-participants.md",
+        "_participants/making-ai-transparent-and-accountable-by-rappler-community-survey-participants.md",
+        "_participants/making-ai-transparent-and-accountable-by-rappler-survey-participants.md",
+        "_resources/can-we-use-ai-to-enrich-democratic-consultations.md",
+        "_resources/preliminary-report-making-ai-systems-accountable-through-a-transparent-grassroots-based-consultation.md"
+      ]
+    },
+    "125": {
+      "caseId": 125,
+      "slug": "unesco-guidelines-for-the-governance-of-digital-platforms",
+      "permId": "81f6cced231d94cd",
+      "title": "UNESCO Guidelines for the Governance of Digital Platforms",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_participants/unesco-guidelines-for-the-governance-of-digital-platforms-distributed-deliberative-consultations.md",
+        "_participants/unesco-guidelines-for-the-governance-of-digital-platforms-internet-for-trust-conference.md",
+        "_participants/unesco-guidelines-for-the-governance-of-digital-platforms-pilot-deliberative-consultations.md",
+        "_resources/ai-governance-from-the-global-south-lessons-from-decentralized-deliberation.md",
+        "_resources/case-study-participatory-development-of-the-guidelines-for-the-governance-of-digital-platforms.md",
+        "_resources/how-to-organise-3d-distributed-consultations-a-practical-guide.md",
+        "_resources/how-to-organised-deliberative-consultations-a-practical-guide.md"
+      ]
+    },
+    "127": {
+      "caseId": 127,
+      "slug": "liverpool-city-region-residents-assembly-on-data-and-ai",
+      "permId": "c20e4ba9f1af719f",
+      "title": "Liverpool City Region Residents' Assembly on Data and AI",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_messages/an-independent-review-takes-place-at-minimum-every-two-years-on-partners-use-of-the-charter-changes.md",
+        "_messages/communicate-on-outcomes-through-a-public-register-of-data-and-ai-projects-flag-projects-which-use-ai.md",
+        "_messages/ensure-accountability-at-all-levels-including-a-declaration-of-responsibility-for-each-data-and-ai-p.md",
+        "_messages/ensure-that-actions-have-consequences-projects-and-people-must-recognise-that-innovation-with-data-a.md",
+        "_messages/ensure-that-the-five-safes-safe-data-projects-people-settings-and-outputs-and-the-uk-general-data-pr.md",
+        "_messages/im-just-hopeful-that-we-can-be-a-voice-for-the-people-in-the-region-like-because-its-such-a-diverse.md",
+        "_messages/inspire-trust-between-organisations-and-residents-by-being-honest-in-how-data-is-collected-used-and.md",
+        "_messages/keep-up-to-date-on-legislation-and-policy-changes-on-data-and-ai-always-abide-by-and-adhere-to-the-r.md",
+        "_messages/my-fear-is-the-downside-ai-will-just-be-used-really-to-make-money-rather-than-benefiting-the-people.md",
+        "_messages/my-hope-is-that-if-used-with-the-best-interests-with-the-public-in-mind-the-use-of-data-and-ai-can-d.md",
+        "_messages/promote-fairness-universal-access-and-equity-in-the-development-of-data-and-ai-innovation-ensure-div.md",
+        "_messages/protect-the-dignity-identities-and-privacy-of-lcr-residents.md",
+        "_messages/use-data-and-ai-for-the-good-and-benefit-of-the-community-and-the-liverpool-city-region-lcr-where-po.md",
+        "_messages/use-data-and-ai-to-drive-innovation-in-the-lcr-but-counteract-negative-impacts-on-the-environment-an.md",
+        "_participants/liverpool-city-region-residents-assembly-on-data-and-ai-liverpool-city-region-residents.md",
+        "_resources/facilitator-guides-and-workshop-resources.md",
+        "_resources/final-report-2.md",
+        "_resources/how-to-guide.md",
+        "_resources/independent-evaluation-1.md"
+      ]
+    },
+    "129": {
+      "caseId": 129,
+      "slug": "edinburgh-students-assembly-on-genai-in-higher-education",
+      "permId": "cadde2a63a907f6c",
+      "title": "Edinburgh Students' Assembly on GenAI in Higher Education",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_messages/1-we-value-experimentation-we-believe-in-embracing-emerging-technologies-including-generative-ai-gen.md",
+        "_messages/2-we-embrace-sustainability-driven-innovation-and-conscious-change-we-believe-that-it-is-our-respons.md",
+        "_messages/3-we-believe-in-upholding-the-integrity-of-education-genai-should-be-used-as-a-tool-to-enhance-not-r.md",
+        "_messages/4-we-advocate-for-an-empathetic-understanding-of-individuality-we-respect-individual-approaches-to-t.md",
+        "_messages/5-we-strive-towards-trust-and-transparency-we-should-be-able-to-be-held-accountable-for-the-way-in-w.md",
+        "_messages/6-we-believe-in-a-democratically-governed-genai-we-encourage-active-participation-and-open-lines-of.md",
+        "_messages/7-we-strive-towards-equality-inclusion-and-accessibility-genai-must-not-be-a-tool-that-excludes-indi.md",
+        "_participants/edinburgh-students-assembly-on-genai-in-higher-education-students.md",
+        "_resources/genai-in-higher-education-leveraging-deliberation-to-tackle-complex-policy-issues.md",
+        "_resources/generative-ai-in-higher-education-harnessing-deliberation-to-tackle-complex-policy-issues-msc-disser.md",
+        "_resources/polis-report.md",
+        "_resources/project-report.md",
+        "_resources/project-website-2.md"
+      ]
+    },
+    "140": {
+      "caseId": 140,
+      "slug": "edinburgh-data-ai-exchange",
+      "permId": "c2b1f8965b10ea7f",
+      "title": "Edinburgh Data & AI Exchange",
+      "updatedAt": "2026-11-13T12:51:18Z",
+      "caseVersion": null,
+      "publishedAt": "2026-11-13T12:51:18Z",
+      "seededFromGit": true,
+      "linkedFiles": [
+        "_messages/build-explicit-frameworks-distinguishing-between-categories-of-public-sector.md",
+        "_messages/commission-a-long-term-ai-infrastructure-strategy-on-a-significantly-longer-term-planning-horizon-mo-1.md",
+        "_messages/commission-a-long-term-ai-infrastructure-strategy-on-a-significantly-longer-term-planning-horizon-mo.md",
+        "_messages/commission-research-into-the-privacy-risks-of-training-ai-models-using-secure-data-environments-and.md",
+        "_messages/decision-and-the-role-data-analytics-may-appropriately-play-in-each-with-mandatory-impact-assessment.md",
+        "_messages/develop-improved-mechanisms-and-guidance-for-commercial-access-to-scottish-health-data-that-will-ens-1.md",
+        "_messages/develop-improved-mechanisms-and-guidance-for-commercial-access-to-scottish-health-data-that-will-ens.md",
+        "_messages/engage-as-a-co-funder-in-any-eu-foundational-ai-model-development-ensuring-uk-and-scottish-values-cu.md",
+        "_messages/engage-as-a-co-funder-in-any-eu-foundational-model-development-ensuring-uk-and-scottish-values-cultu.md",
+        "_messages/establish-a-national-framework-for-ai-in-health-that-explicitly-distinguishes-between-administrative.md",
+        "_messages/establish-a-standing-citizens-assembly-on-ai-and-society-sustained-and-properly-resourced-with-the-u-1.md",
+        "_messages/establish-a-standing-citizens-assembly-on-ai-and-society-sustained-and-properly-resourced-with-the-u.md",
+        "_messages/integrate-ai-education-into-the-school-curriculum-and-provide-adequate-training-and-support-for-teac.md",
+        "_messages/invest-in-ways-of-ensuring-relevant-findings-from-research-using-nhs-scotland-data-can-flow-back-int.md",
+        "_messages/match-the-designation-of-the-uks-national-supercomputer-based-at-the-national-supercomputing-centre-1.md",
+        "_messages/match-the-designation-of-the-uks-national-supercomputer-based-at-the-national-supercomputing-centre.md",
+        "_messages/provide-sustained-investment-in-data-and-ai-skills-as-an-industrial-strategy-commitment-not-a-discre-1.md",
+        "_messages/provide-sustained-investment-in-data-and-ai-skills-as-an-industrial-strategy-commitment-not-a-discre.md",
+        "_messages/publish-clear-accessible-information-on-the-environmental-performance-of-scottish-ai-and-data-infras.md",
+        "_messages/require-any-new-commercial-data-centre-development-in-scotland-to-establish-a-community-benefit-trus.md",
+        "_messages/review-the-practical-application-of-article-22-gdprs-human-in-the-loop-requirement-in-healthcare-and.md",
+        "_messages/review-the-regulatory-approval-pathway-for-ai-enabled-health-applications-through-the-medicines-and.md",
+        "_messages/work-with-international-partners-to-develop-and-enforce-cross-jurisdictional-consequences-for-platfo.md",
+        "_participants/edinburgh-data-ai-exchange-stakeholders.md",
+        "_resources/governing-the-future-recommendations-from-the-edinburgh-data-and-ai-exchange.md",
+        "_resources/research-poster.md"
+      ]
+    }
+  }
+}

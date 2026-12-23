@@ -6,21 +6,20 @@ slug: google
 # Name
 name: Google
 # Website address
-website-address: https://about.google/
+website-address: "https://about.google/"
 # Organisation type
 organisation-type:
 - Private sector
-# Mission statement (DATA CLEANING NEEDED)
-mission-statement: 'To organize the world''s information and make it universally accessible
-  and useful. (Source: https://about.google/)'
+# Mission statement
+mission-statement: "To organize the world's information and make it universally accessible and useful. (Source: https://about.google/)"
 # Main Location
 main-location:
 - mountain-view-california-usa
-# Funding organisation for
-funding-organisation-for:
-- data-feminism-lab-massachusetts-institute-of-technology
-- feminicidio-uruguay
 # Lead organisation for
 lead-organisation-for:
-- feminicidio-uruguay
+- going-places-participatory-localized-red-teaming-for-text-to-image-safety-in-the-global-south
+# Funding organisation for
+funding-organisation-for:
+- we-the-internet
+- going-places-participatory-localized-red-teaming-for-text-to-image-safety-in-the-global-south
 ---

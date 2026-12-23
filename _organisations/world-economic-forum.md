@@ -7,5 +7,5 @@ slug: world-economic-forum
 name: World Economic Forum
 # Involved organisation for
 involved-organisation-for:
-- data-feminism-lab-massachusetts-institute-of-technology
+- we-the-internet
 ---

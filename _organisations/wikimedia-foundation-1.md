@@ -7,5 +7,5 @@ slug: wikimedia-foundation-1
 name: Wikimedia Foundation
 # Involved organisation for
 involved-organisation-for:
-- data-feminism-lab-massachusetts-institute-of-technology
+- we-the-internet
 ---

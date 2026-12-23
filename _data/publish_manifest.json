@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T17:27:17.292Z",
+  "updatedAt": "2026-12-23T17:33:51.890Z",
   "cases": {
     "1": {
       "caseId": 1,
@@ -1453,10 +1453,10 @@
       "slug": "we-the-internet",
       "permId": "6420c15b446b7828",
       "title": "We the Internet",
-      "updatedAt": "2026-11-13T12:51:18Z",
-      "caseVersion": null,
-      "publishedAt": "2026-11-13T12:51:18Z",
-      "seededFromGit": true,
+      "updatedAt": "2026-11-15 14:16:30.149+00:00",
+      "caseVersion": 1,
+      "publishedAt": "2026-12-23T17:33:51.890Z",
+      "publishedBy": "Tim Davies",
       "linkedFiles": [
         "_messages/across-all-themes-citizens-strongly-backed-multistakeholder-global-science-based-governance-and-saw.md",
         "_messages/citizens-said-their-own-understanding-of-ai-was-not-high-enough-for-a-fully-informed-debate-and-judg.md",

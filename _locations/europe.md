@@ -17,5 +17,5 @@ organisations:
 - european-union-next-generation-eu-mission-4-component-1-cup-i52b22000890005
 # Participants
 participants:
-- alignment-assembly-on-culture-for-ai-online-survey
+- alignment-assembly-on-culture-for-ai
 ---

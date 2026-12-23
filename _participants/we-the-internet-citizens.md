@@ -19,13 +19,12 @@ recruitment-method: Other
 # Recruitment description
 recruitment-description: Mix of methods depending on the country
 # Was there a specific target population?
-was-there-a-specific-target-population: Representative of the diversity of their country
-  + quota for low digital literacy
+was-there-a-specific-target-population: Representative of the diversity of their country + quota for low digital literacy
 # Where were participants from?
 where-were-participants-from: 76 countries
 # Which of the following methods were used to engage participants?
 which-of-the-following-methods-were-used-to:
-- "Citizens\u2019 Assembly"
+- "Citizens’ Assembly"
 - Deliberation
 # Do any of the following apply?
 do-any-of-the-following-apply:

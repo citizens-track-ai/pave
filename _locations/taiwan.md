@@ -16,9 +16,7 @@ cases:
 - taiwan-ministry-of-digital-affairs-cip-democratizing-ai-futures
 # Participants
 participants:
-- collective-intelligence-project-global-dialogues-june-2025
-- taiwan-ministry-of-digital-affairs-cip-democratizing-ai-futures-experts-and-volunteers
-- taiwan-ministry-of-digital-affairs-cip-democratizing-ai-futures-netizens
+- taiwan-ministry-of-digital-affairs-cip-democratizing-ai-futures
 - deliberative-polling-on-utilizing-ai-to-enhance-information-integrity-survey-participants
 - deliberative-polling-on-utilizing-ai-to-enhance-information-integrity-deliberation-assembly-particip
 ---

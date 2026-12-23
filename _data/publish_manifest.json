@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T17:33:51.890Z",
+  "updatedAt": "2026-12-23T17:48:32.720Z",
   "cases": {
     "1": {
       "caseId": 1,
@@ -1082,13 +1082,14 @@
       "slug": "deliberative-polling-on-utilizing-ai-to-enhance-information-integrity",
       "permId": "403f7c57238ab843",
       "title": "Deliberative Polling on Utilizing AI to Enhance Information Integrity",
-      "updatedAt": "2026-11-13T12:51:18Z",
-      "caseVersion": null,
-      "publishedAt": "2026-11-13T12:51:18Z",
-      "seededFromGit": true,
+      "updatedAt": "2026-12-08 09:57:26.028+00:00",
+      "caseVersion": 1,
+      "publishedAt": "2026-12-23T17:48:32.720Z",
+      "publishedBy": "Tim Davies",
       "linkedFiles": [
         "_participants/deliberative-polling-on-utilizing-ai-to-enhance-information-integrity-deliberation-assembly-particip.md",
-        "_participants/deliberative-polling-on-utilizing-ai-to-enhance-information-integrity-survey-participants.md"
+        "_participants/deliberative-polling-on-utilizing-ai-to-enhance-information-integrity-survey-participants.md",
+        "_resources/project-write-up.md"
       ]
     },
     "82": {
